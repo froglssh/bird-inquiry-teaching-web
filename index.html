@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>看YT學探究：鳥語研究 | 台北市麗山高中生物科林獻升老師製作</title>
+  <style>
+    :root {
+      --ink: #17212b;
+      --muted: #5b6773;
+      --line: #d8e1e8;
+      --paper: #fbfcfd;
+      --panel: #ffffff;
+      --sky: #1f6feb;
+      --teal: #00897b;
+      --leaf: #2f855a;
+      --gold: #b7791f;
+      --coral: #cf4b3f;
+      --violet: #6d5bd0;
+      --shadow: 0 18px 50px rgba(23, 33, 43, 0.12);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", Arial, sans-serif;
+      line-height: 1.75;
+    }
+
+    a { color: inherit; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+      padding: 10px 5vw;
+      background: rgba(255, 255, 255, 0.93);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(12px);
+    }
+
+    .brand {
+      color: var(--teal);
+      font-size: 14px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 6px;
+    }
+
+    .nav a {
+      padding: 6px 10px;
+      border-radius: 7px;
+      color: var(--muted);
+      font-size: 13px;
+      text-decoration: none;
+    }
+
+    .nav a:hover {
+      background: #eef8f7;
+      color: var(--teal);
+    }
+
+    .hero {
+      min-height: 92vh;
+      display: grid;
+      grid-template-columns: minmax(0, 1.02fr) minmax(320px, 0.98fr);
+      align-items: center;
+      gap: 38px;
+      padding: 54px 5vw 44px;
+      background:
+        linear-gradient(120deg, rgba(255,255,255,0.98), rgba(255,255,255,0.76)),
+        url("1節課教學/大山雀鳥語研究資訊圖.png") center right / contain no-repeat;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .kicker {
+      display: inline-flex;
+      margin-bottom: 18px;
+      padding: 7px 12px;
+      border: 1px solid #b7dfd9;
+      border-radius: 999px;
+      background: #edfafa;
+      color: var(--teal);
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(38px, 5vw, 72px);
+      line-height: 1.06;
+      letter-spacing: 0;
+    }
+
+    .hero p {
+      max-width: 780px;
+      margin: 20px 0 0;
+      color: #33424f;
+      font-size: 18px;
+    }
+
+    .teacher-mark {
+      margin-top: 18px;
+      color: var(--coral);
+      font-weight: 800;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+    }
+
+    .btn {
+      min-height: 42px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 9px 15px;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: white;
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 800;
+      box-shadow: 0 4px 14px rgba(23,33,43,0.06);
+    }
+
+    .btn.primary {
+      border-color: var(--sky);
+      background: var(--sky);
+      color: white;
+    }
+
+    .video-shell {
+      overflow: hidden;
+      border: 1px solid #1d2a35;
+      border-radius: 8px;
+      background: #0f1720;
+      box-shadow: var(--shadow);
+    }
+
+    .video-wrap {
+      aspect-ratio: 16 / 9;
+      background: #101820;
+    }
+
+    video {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: contain;
+      background: #101820;
+    }
+
+    .video-caption {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 13px 16px;
+      color: #dbe7ef;
+      font-size: 14px;
+    }
+
+    .video-caption a {
+      color: #bfe9e4;
+      font-weight: 800;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    main {
+      width: min(1180px, 90vw);
+      margin: 0 auto;
+    }
+
+    section {
+      padding: 54px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 24px;
+      margin-bottom: 24px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 30px;
+      line-height: 1.2;
+    }
+
+    h3 {
+      margin: 22px 0 12px;
+      font-size: 21px;
+      line-height: 1.35;
+    }
+
+    .section-head p {
+      max-width: 660px;
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .grid { display: grid; gap: 18px; }
+    .grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+    .card {
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel);
+      box-shadow: 0 10px 28px rgba(23,33,43,0.06);
+    }
+
+    .card h3 { margin-top: 0; }
+    .card p { margin: 0; color: var(--muted); }
+
+    .metric { border-top: 5px solid var(--teal); }
+    .metric:nth-child(2) { border-top-color: var(--gold); }
+    .metric:nth-child(3) { border-top-color: var(--violet); }
+
+    .tag {
+      display: inline-flex;
+      margin-bottom: 10px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: #eff4f8;
+      color: #33424f;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .media-panel {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap: 22px;
+      align-items: start;
+    }
+
+    .media-panel img {
+      width: 100%;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+      background: white;
+    }
+
+    th, td {
+      padding: 13px 14px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+      text-align: left;
+    }
+
+    th {
+      background: #eef6f6;
+      color: #17433f;
+      font-weight: 800;
+    }
+
+    tr:last-child td { border-bottom: 0; }
+
+    .concept {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .node {
+      min-height: 126px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 17px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .node strong {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--teal);
+      font-size: 18px;
+    }
+
+    .timeline {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .step {
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .step b {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--sky);
+      font-size: 18px;
+    }
+
+    .question { border-left: 5px solid var(--sky); }
+    .question:nth-child(2n) { border-left-color: var(--teal); }
+
+    .answer-space {
+      min-height: 72px;
+      margin-top: 10px;
+      border: 1px dashed #aab7c2;
+      border-radius: 8px;
+      background: #fbfcfd;
+    }
+
+    details {
+      margin-top: 14px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    summary {
+      cursor: pointer;
+      padding: 13px 16px;
+      background: #f5fbfb;
+      color: var(--teal);
+      font-weight: 800;
+    }
+
+    details > div {
+      padding: 16px;
+      color: #33424f;
+    }
+
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .yt-card {
+      display: block;
+      padding: 14px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+      text-decoration: none;
+    }
+
+    .yt-card:hover {
+      border-color: var(--sky);
+      background: #f4f8ff;
+    }
+
+    .yt-card strong {
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .yt-card span {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .resource-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .resource {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+      padding: 13px 14px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+      text-decoration: none;
+    }
+
+    .resource:hover {
+      border-color: var(--teal);
+      background: #f3fbfa;
+    }
+
+    .resource span:first-child { font-weight: 800; }
+    .resource span:last-child {
+      flex: 0 0 auto;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    audio {
+      width: 100%;
+      margin-top: 12px;
+    }
+
+    .footer {
+      padding: 34px 5vw;
+      background: #17212b;
+      color: white;
+    }
+
+    @media (max-width: 920px) {
+      .hero,
+      .media-panel,
+      .grid.two,
+      .grid.three,
+      .timeline,
+      .concept,
+      .video-grid,
+      .resource-list {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        min-height: auto;
+        padding-bottom: 360px;
+        background:
+          linear-gradient(180deg, rgba(255,255,255,0.98), rgba(255,255,255,0.86)),
+          url("1節課教學/大山雀鳥語研究資訊圖.png") center bottom / 78% auto no-repeat;
+      }
+
+      .section-head { display: block; }
+      .section-head p { margin-top: 10px; }
+    }
+
+    @media (max-width: 620px) {
+      .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+      .nav { justify-content: flex-start; }
+      .hero { padding: 34px 6vw 280px; }
+      h1 { font-size: 38px; }
+      th, td { padding: 10px; font-size: 14px; }
+    }
+
+    @media print {
+      .topbar, .cta-row, .video-shell { display: none; }
+      body, .hero { background: white; }
+      section { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">台北市麗山高中生物科林獻升老師製作</div>
+    <nav class="nav" aria-label="頁面導覽">
+      <a href="#overview">課程核心</a>
+      <a href="#videos">影片牆</a>
+      <a href="#concepts">知識整理</a>
+      <a href="#lesson">教學流程</a>
+      <a href="#inquiry">探究任務</a>
+      <a href="#resources">素材連結</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <div class="kicker">看 YT 學探究</div>
+      <h1>看YT學探究：鳥語研究</h1>
+      <p>以鈴木俊貴博士的大山雀語言研究為核心，整合鳥類詞彙、蛇單字、警戒與集合文法、錯視實驗、雙喇叭實驗、跨物種溝通與校園鳥類行為探究，帶學生走過觀察、提問、假說、實驗、論證與發表的完整科學歷程。</p>
+      <div class="teacher-mark">台北市麗山高中生物科林獻升老師製作</div>
+      <div class="cta-row">
+        <a class="btn primary" href="https://www.youtube.com/watch?v=Jb6Z0UvmP-Y" target="_blank" rel="noopener">開啟主影片</a>
+        <a class="btn" href="https://drive.google.com/file/d/1aMVroMDyMTiCb6tvCTkACNmZQbo3sx54/view?usp=drive_link">1 節學生版</a>
+        <a class="btn" href="https://drive.google.com/file/d/1ryEhzvJBuC5-qgELysONqpr08qcGgevc/view?usp=drive_link">14 節教案</a>
+      </div>
+    </div>
+
+    <div class="video-shell">
+      <div class="video-wrap">
+        <iframe src="https://www.youtube.com/embed/Jb6Z0UvmP-Y" title="鳥類的秘密語言" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="width: 100%; height: 100%; border: 0; display: block;"></iframe>
+      </div>
+      <div class="video-caption">
+        <span>YouTube 播放：破解密碼，發現鳥類的秘密語言</span>
+        <a href="https://www.youtube.com/watch?v=Jb6Z0UvmP-Y" target="_blank" rel="noopener">前往 YouTube</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section id="overview">
+      <div class="section-head">
+        <h2>課程核心</h2>
+        <p>本頁整合資料夾內 1 節、2 節、14 節課程版本，以及影片、簡報、補充研究、資訊圖、學習單、教案與網頁素材，形成一份可直接上課使用的探究教學入口。</p>
+      </div>
+      <div class="grid three">
+        <article class="card metric">
+          <span class="tag">科學故事</span>
+          <h3>從森林中的好奇心開始</h3>
+          <p>鈴木俊貴博士從大山雀豐富叫聲與分享食物行為出發，挑戰「動物叫聲只是情緒反應」的傳統觀點。</p>
+        </article>
+        <article class="card metric">
+          <span class="tag">關鍵證據</span>
+          <h3>聲音能喚起具體心像</h3>
+          <p>「喳喳喳」不是普通警報，而能讓大山雀尋找蛇；錯視實驗以移動樹枝證明鳥腦中浮現蛇的意象。</p>
+        </article>
+        <article class="card metric">
+          <span class="tag">探究實作</span>
+          <h3>從案例分析走向校園研究</h3>
+          <p>14 節課版本引導學生規劃校園鳥類行為專題，進行田野觀察、資料分析、科學寫作與成果發表。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="videos">
+      <div class="section-head">
+        <h2>YouTube 影片資源牆</h2>
+        <p>使用者提供的七支影片已整理為可外開連結；本機影音素材則放在下方素材區。</p>
+      </div>
+      <div class="video-grid">
+        <a class="yt-card" href="https://www.youtube.com/watch?v=Jb6Z0UvmP-Y" target="_blank" rel="noopener"><strong>全球首位破解鳥類語言的日本學者</strong><span>主題導入：大山雀、鈴木俊貴、鳥語研究</span></a>
+        <a class="yt-card" href="https://www.youtube.com/watch?v=ayV1O4d6Izo" target="_blank" rel="noopener"><strong>鳥語研究延伸影片 2</strong><span>搭配課程分段觀看與討論</span></a>
+        <a class="yt-card" href="https://www.youtube.com/watch?v=Bux6nfFT4qo" target="_blank" rel="noopener"><strong>鳥語研究延伸影片 3</strong><span>可作為 2 節或 14 節課程補充素材</span></a>
+        <a class="yt-card" href="https://www.youtube.com/watch?v=SA1YjowprWE" target="_blank" rel="noopener"><strong>鳥語研究延伸影片 4</strong><span>搭配文法與實驗設計討論</span></a>
+        <a class="yt-card" href="https://www.youtube.com/watch?v=a-7xz2HlHk4" target="_blank" rel="noopener"><strong>鳥語研究延伸影片 5</strong><span>搭配動物語言學與跨物種溝通</span></a>
+        <a class="yt-card" href="https://www.youtube.com/watch?v=-MolvjR0iJc" target="_blank" rel="noopener"><strong>鳥語研究延伸影片 6</strong><span>搭配科學家故事與人文反思</span></a>
+        <a class="yt-card" href="https://www.youtube.com/watch?v=xqnngXl9eSs" target="_blank" rel="noopener"><strong>鳥語研究延伸影片 7</strong><span>搭配成果分享或課後自學</span></a>
+      </div>
+    </section>
+
+    <section id="concepts">
+      <div class="section-head">
+        <h2>知識整理</h2>
+        <p>由 1 節、2 節、14 節教材與補充研究整理出鳥語研究的核心概念與探究亮點。</p>
+      </div>
+      <div class="media-panel">
+        <img src="1節課教學/大山雀鳥語研究資訊圖.png" alt="大山雀鳥語研究資訊圖">
+        <div class="grid">
+          <article class="card">
+            <h3>詞彙：聲音可以指稱事物</h3>
+            <p>大山雀面對不同威脅會發出不同叫聲。「喳喳喳」能指稱蛇，讓鳥產生尋找蛇的行為，而不只是一般緊張或恐懼。</p>
+          </article>
+          <article class="card">
+            <h3>文法：順序會改變意義</h3>
+            <p>「警戒＋集合」能引發大山雀聚集並共同驅趕威脅，但若順序顛倒，反應會消失，顯示叫聲組合具有語序規則。</p>
+          </article>
+          <article class="card">
+            <h3>方法：優雅的實驗設計</h3>
+            <p>鈴木博士利用播放聲音、移動樹枝、聲音順序顛倒、雙喇叭等方式，逐步排除替代解釋，建立更強的論證。</p>
+          </article>
+        </div>
+      </div>
+
+      <h3>探究案例對照表</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>研究問題</th>
+            <th>實驗設計</th>
+            <th>證據與推論</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>大山雀叫聲是否有特定意義？</td>
+            <td>長期田野觀察，記錄叫聲與行為情境。</td>
+            <td>不同叫聲反覆對應不同外界事件，支持「詞彙」假說。</td>
+          </tr>
+          <tr>
+            <td>「喳喳喳」是否代表蛇？</td>
+            <td>播放蛇叫聲並拉動樹枝，檢查鳥是否將樹枝誤認為蛇。</td>
+            <td>聲音能影響視覺判斷，支持該叫聲能喚起蛇的具體心像。</td>
+          </tr>
+          <tr>
+            <td>鳥語是否有文法？</td>
+            <td>播放「警戒＋集合」與顛倒順序版本，比較反應。</td>
+            <td>正確順序有反應，顛倒後無反應，支持語序規則。</td>
+          </tr>
+          <tr>
+            <td>句子能否由不同個體拼湊？</td>
+            <td>雙喇叭實驗檢查聲音來源與完整語句的影響。</td>
+            <td>鳥類對語句來源與完整性有反應差異，支持更精細的語言模型。</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="concept" aria-label="探究歷程">
+        <div class="node"><strong>觀察</strong>大山雀叫聲豐富，且不同行為情境下叫聲不同。</div>
+        <div class="node"><strong>假說</strong>若叫聲具有詞彙意義，則播放特定聲音應誘發特定搜尋行為。</div>
+        <div class="node"><strong>實驗</strong>以播放實驗、錯視實驗、語序顛倒與雙喇叭設計排除替代解釋。</div>
+        <div class="node"><strong>發表</strong>將鳥語研究推進動物語言學，並轉化為科普與教育行動。</div>
+      </div>
+    </section>
+
+    <section id="lesson">
+      <div class="section-head">
+        <h2>教學流程</h2>
+        <p>資料夾包含 1 節、2 節與 14 節三種版本，可依課程時間彈性使用。</p>
+      </div>
+      <div class="timeline">
+        <article class="step">
+          <b>1 節</b>
+          <strong>快速探究</strong>
+          <p>用主影片建立情境，聚焦大山雀詞彙、文法與實驗設計。</p>
+        </article>
+        <article class="step">
+          <b>2 節</b>
+          <strong>案例拆解</strong>
+          <p>第一節分析核心概念與假說驗證，第二節完成綜合思辨與圖表解讀。</p>
+        </article>
+        <article class="step">
+          <b>14 節</b>
+          <strong>完整專題</strong>
+          <p>從影片案例走向校園鳥類行為探究，完成田野觀察與成果發表。</p>
+        </article>
+        <article class="step">
+          <b>延伸</b>
+          <strong>補充研究</strong>
+          <p>搭配鈴木俊貴、動物語言學、大山雀物種介紹與深度研究報告。</p>
+        </article>
+      </div>
+
+      <details>
+        <summary>14 節課程架構摘要</summary>
+        <div>
+          <p><strong>第 1-3 節：</strong>影片分析與鈴木博士研究案例，建立探究概念模型。</p>
+          <p><strong>第 4-8 節：</strong>學生小組規劃校園鳥類行為探究，設計觀察方法、紀錄表與變因。</p>
+          <p><strong>第 9-12 節：</strong>整理資料、繪製圖表、撰寫 IMRD 式小論文或探究報告。</p>
+          <p><strong>第 13-14 節：</strong>成果發表、同儕回饋與反思，完成探究循環。</p>
+        </div>
+      </details>
+    </section>
+
+    <section id="inquiry">
+      <div class="section-head">
+        <h2>探究任務與教師提示</h2>
+        <p>保留學生作答空間，並將教師參考提示收在可展開區塊中，方便投影、自學或課後複習。</p>
+      </div>
+      <div class="grid two">
+        <article class="card question">
+          <h3>任務一：提出研究問題</h3>
+          <p>鈴木博士最初觀察到大山雀叫聲豐富多樣，請將這個觀察轉化為一個可探究問題。</p>
+          <div class="answer-space"></div>
+          <details>
+            <summary>教師提示</summary>
+            <div>範例：大山雀不同叫聲是否對應特定外界事物或行為反應？這些叫聲是否構成具有詞彙與文法規則的溝通系統？</div>
+          </details>
+        </article>
+
+        <article class="card question">
+          <h3>任務二：設計「蛇單字」實驗</h3>
+          <p>若要證明「喳喳喳」代表蛇，而不只是一般警戒聲，你會如何設計實驗？</p>
+          <div class="answer-space"></div>
+          <details>
+            <summary>教師提示</summary>
+            <div>可播放「喳喳喳」聲音，並提供模糊視覺刺激，例如拉動樹枝模擬蛇移動。若大山雀在聽到聲音後對樹枝產生尋找或警戒行為，支持聲音能喚起蛇的心像。</div>
+          </details>
+        </article>
+
+        <article class="card question">
+          <h3>任務三：判斷文法證據</h3>
+          <p>為什麼「警戒＋集合」有效，而「集合＋警戒」無效，可以作為鳥語有文法的證據？</p>
+          <div class="answer-space"></div>
+          <details>
+            <summary>教師提示</summary>
+            <div>若只是兩個情緒聲音的疊加，順序顛倒後仍可能有效；但大山雀只對特定順序有反應，表示聲音排列順序影響意義，這接近文法規則。</div>
+          </details>
+        </article>
+
+        <article class="card question">
+          <h3>任務四：設計校園鳥類行為探究</h3>
+          <p>選一種校園常見鳥類，設計一個可觀察、可記錄、可分析的行為研究題目。</p>
+          <div class="answer-space"></div>
+          <details>
+            <summary>教師提示</summary>
+            <div>可研究白頭翁、麻雀、綠繡眼等鳥類在不同時段、天氣、人類干擾或食物來源下的覓食、鳴叫、警戒或群聚行為。需明確界定操縱變因、應變變因與控制變因。</div>
+          </details>
+        </article>
+      </div>
+
+      <details>
+        <summary>動物觀察倫理提醒</summary>
+        <div>校園鳥類探究應以非侵入式觀察為原則，不捕捉、不驅趕、不破壞巢位，不播放過量誘鳥聲音干擾繁殖或覓食。若進行聲音播放或餵食相關設計，需先評估對野生動物行為與生態的影響。</div>
+      </details>
+    </section>
+
+    <section id="resources">
+      <div class="section-head">
+        <h2>資料夾素材連結</h2>
+        <p>下列連結對應到資料夾中的主要素材；網頁與素材放在同一資料夾結構中時可直接開啟。</p>
+      </div>
+      <div class="grid two">
+        <article class="card">
+          <h3>本機影音</h3>
+          <div class="resource-list">
+            <a class="resource" href="https://drive.google.com/file/d/1KKFLBnc4JeWv7LlJgzA3nfcjl7BsMvtY/view?usp=drive_link"><span>破解密碼：鳥類秘密語言</span><span>MP4</span></a>
+            <a class="resource" href="https://drive.google.com/file/d/1pf1uYDHY9mwiJf9o0YxQ539ARvi81VE8/view?usp=drive_link"><span>我懂鳥語 上</span><span>MP4</span></a>
+            <a class="resource" href="https://drive.google.com/file/d/10P6Bmhp7GrsEBV9iiXkU-lRycjetPqI8/view?usp=drive_link"><span>鳥也有文法</span><span>MP4</span></a>
+            <a class="resource" href="https://drive.google.com/file/d/1ixrvyQk4GuNmxqu4nCjOZ8QFjckpDDJJ/view?usp=drive_link"><span>我懂鳥語 下</span><span>MP4</span></a>
+            <a class="resource" href="https://drive.google.com/file/d/1qQ5qqr1TVwRfApwDo3odpKEZkCey1-Q0/view?usp=drive_link"><span>鳥語揭密音訊</span><span>M4A</span></a>
+          </div>
+          <audio controls src="https://drive.google.com/uc?export=download&id=1qQ5qqr1TVwRfApwDo3odpKEZkCey1-Q0"></audio>
+        </article>
+
+        <article class="card">
+          <h3>1 節課程</h3>
+          <div class="resource-list">
+            <a class="resource" href="https://drive.google.com/file/d/1XqlOixkdk6tfvMIZtQO40m0UYHHsNl_a/view?usp=drive_link"><span>1 節教案</span><span>PDF</span></a>
+            <a class="resource" href="https://drive.google.com/file/d/1NozSSN8ZRFxPVyJ_VNqH4YAt0SPxejOl/view?usp=drive_link"><span>1 節教案可編輯</span><span>DOCX</span></a>
+            <a class="resource" href="https://drive.google.com/file/d/1aMVroMDyMTiCb6tvCTkACNmZQbo3sx54/view?usp=drive_link"><span>1 節學生版學習單</span><span>PDF</span></a>
+            <a class="resource" href="https://drive.google.com/file/d/17ekeMPLzdlv324Q9wRha5HZzS1App6dA/view?usp=drive_link"><span>1 節教師版學習單</span><span>PDF</span></a>
+            <a class="resource" href="1節課教學/大山雀鳥語研究資訊圖.png"><span>大山雀鳥語資訊圖</span><span>PNG</span></a>
+            <a class="resource" href="https://drive.google.com/file/d/1pxkMutJ6tWDT6ZbbDv2Zx3qughxud1Gr/view?usp=drive_link"><span>鳥的語言與文法筆記</span><span>PDF</span></a>
+            <a class="resource" href="1節課教學/網頁/看YT學生物探究_日本鳥語研究_學習單（教師版）_1節（網頁）.html"><span>1 節教師版網頁</span><span>HTML</span></a>
+            <a class="resource" href="1節課教學/網頁/看YT學生物探究_日本鳥語研究_學習單（學生版）_1節.html"><span>1 節學生版網頁</span><span>HTML</span></a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>2 節課程</h3>
+          <div class="resource-list">
+            <a class="resource" href="https://drive.google.com/file/d/1M4cKoGasOBgC8gJ-2a3mdPkouPxOQRnl/view?usp=drive_link"><span>2 節學生版學習單</span><span>PDF</span></a>
+            <a class="resource" href="https://drive.google.com/file/d/1qu-D0dxFThuRZvnwFZwUzBbC8hM4f7Vq/view?usp=drive_link"><span>2 節教師版學習單</span><span>PDF</span></a>
+            <a class="resource" href="https://drive.google.com/file/d/1nojGZOkG5oUleOpZ6Y6wRKKekmOl0es6/view?usp=drive_link"><span>2 節學生版可編輯</span><span>DOCX</span></a>
+            <a class="resource" href="https://drive.google.com/file/d/1I6DtYbFhxbDgtcmkrnOxSG6fO0o83Eyy/view?usp=drive_link"><span>2 節教師版可編輯</span><span>DOCX</span></a>
+            <a class="resource" href="https://drive.google.com/file/d/1YbklmbZFu8i3VpLnipG8rI3obUFrZ3zQ/view?usp=drive_link"><span>2 節簡報</span><span>PDF</span></a>
+            <a class="resource" href="2節課教學/網頁/日本鳥語研究學習單（教師版）_2節_Gemini＿Qwen網頁.html"><span>2 節教師版網頁</span><span>HTML</span></a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>14 節完整課程</h3>
+          <div class="resource-list">
+            <a class="resource" href="https://drive.google.com/file/d/1ryEhzvJBuC5-qgELysONqpr08qcGgevc/view?usp=drive_link"><span>14 節教案</span><span>PDF</span></a>
+            <a class="resource" href="https://drive.google.com/file/d/1vEsFSa4YyPdmDfwSyBEpB2MSff7usGYX/view?usp=drive_link"><span>14 節學生學習單</span><span>PDF</span></a>
+            <a class="resource" href="https://drive.google.com/file/d/1_vv7htZECMrM2Hhcc5D9ctFKtXp7Th3a/view?usp=drive_link"><span>14 節學習單解答</span><span>PDF</span></a>
+            <a class="resource" href="https://drive.google.com/file/d/1jywME4m3z-kJTG1jkF5_v8q48kJntYGI/view?usp=drive_link"><span>14 節教案可編輯</span><span>DOCX</span></a>
+            <a class="resource" href="14節課教學/解碼鳥語資訊圖.png"><span>解碼鳥語資訊圖</span><span>PNG</span></a>
+            <a class="resource" href="14節課教學/網頁/看YT學生物探究＿解碼鳥語＿教案＿14節＿Qwen網頁.html"><span>14 節教案網頁</span><span>HTML</span></a>
+            <a class="resource" href="14節課教學/網頁/看YT學生物探究＿解碼鳥語＿學生學習單＿14節＿Qwen網頁.html"><span>14 節學生網頁</span><span>HTML</span></a>
+            <a class="resource" href="14節課教學/網頁/看YT學生物探究＿解碼鳥語＿學習單解答＿14節＿Qwen網頁.html"><span>14 節解答網頁</span><span>HTML</span></a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>14 節簡報與文章</h3>
+          <div class="resource-list">
+            <a class="resource" href="https://drive.google.com/file/d/1e8XD0pzhPJNMEteUNX7Z6c61_pOGY_md/view?usp=drive_link"><span>解碼鳥語探究之旅</span><span>PDF</span></a>
+            <a class="resource" href="https://drive.google.com/file/d/1_oh4Cloq8CbmpRqGcdHkzvAPMDOwaA2E/view?usp=drive_link"><span>大山雀秘密文法</span><span>PDF</span></a>
+            <a class="resource" href="https://drive.google.com/file/d/1vJHcs53HJrI81fJ3-XGubBHbNbhjkUvM/view?usp=drive_link"><span>鳥語研究簡報</span><span>PDF</span></a>
+            <a class="resource" href="https://drive.google.com/file/d/1dwFeVdFsZpXXhhOr9NcxBWnCs1q-mt6u/view?usp=drive_link"><span>解碼鳥語影片內容文章</span><span>PDF</span></a>
+            <a class="resource" href="14節課教學/網頁/解碼鳥語影片內容文章（網頁）.html"><span>解碼鳥語文章網頁</span><span>HTML</span></a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>補充研究資料</h3>
+          <div class="resource-list">
+            <a class="resource" href="https://drive.google.com/file/d/1_szkrigPodbGXTlUf_vqCvG8nUvY5nGR/view?usp=drive_link"><span>鈴木博士大山雀鳥語研究</span><span>PDF</span></a>
+            <a class="resource" href="補充資料/鈴木博士大山雀鳥語研究 (deepresearch)_網頁＿Qwen.html"><span>大山雀鳥語研究網頁</span><span>HTML</span></a>
+            <a class="resource" href="https://drive.google.com/file/d/1gP5EfBzG5jJypWktmLP9EQxkvnIjSCiA/view?usp=drive_link"><span>鈴木俊貴與動物語言學革命</span><span>PDF</span></a>
+            <a class="resource" href="補充資料/鈴木俊貴與動物語言學的革命（網頁）.html"><span>動物語言學革命網頁</span><span>HTML</span></a>
+            <a class="resource" href="https://drive.google.com/file/d/1Qle7FfnEl_jGJFSOBlKA3COEcMAaNSsj/view?usp=drive_link"><span>大山雀物種深度介紹</span><span>PDF</span></a>
+            <a class="resource" href="https://drive.google.com/file/d/1RmW1fn-k8PfXOpLk0ULYAE5X0f_eVgJt/view?usp=drive_link"><span>大山雀語言系統</span><span>PDF</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>延伸討論</h2>
+        <p>可作為課後作業、小組討論或校園專題研究起點。</p>
+      </div>
+      <div class="grid three">
+        <article class="card">
+          <h3>語言的定義</h3>
+          <p>若動物有詞彙與文法，語言是否仍是人類獨有能力？我們需要如何重新定義語言？</p>
+        </article>
+        <article class="card">
+          <h3>實驗的優雅</h3>
+          <p>為什麼「移動樹枝」這種簡單設計，比昂貴儀器更能回答核心問題？優雅實驗的條件是什麼？</p>
+        </article>
+        <article class="card">
+          <h3>校園行為研究</h3>
+          <p>校園鳥類是否會因人流、天氣、時段或警戒聲而改變行為？學生可用紀錄表與圖表進行論證。</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <strong>看YT學探究：鳥語研究</strong><br>
+    台北市麗山高中生物科林獻升老師製作。素材整合自「114年教案/看YT學探究＿鳥語研究」資料夾，包含 1 節、2 節、14 節課程、教案、學習單、簡報、補充研究、資訊圖與影音資料。
+  </footer>
+</body>
+</html>

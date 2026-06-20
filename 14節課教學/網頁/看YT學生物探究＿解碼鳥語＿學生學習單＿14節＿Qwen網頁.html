@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>《解碼鳥語》學生學習單</title>
+  <style>
+    :root {
+      --bg-color: #f9f9fb;
+      --text-color: #2d3748;
+      --header-color: #4a5568;
+      --accent-color: #3182ce;
+      --card-bg: #ffffff;
+      --border-color: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', 'Microsoft JhengHei', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      line-height: 1.7;
+      padding: 20px;
+      margin: 0;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+      padding-bottom: 20px;
+      border-bottom: 2px solid var(--border-color);
+    }
+
+    h1 {
+      color: var(--header-color);
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: #718096;
+      font-size: 18px;
+    }
+
+    .section {
+      background: var(--card-bg);
+      border-radius: 10px;
+      padding: 25px;
+      margin-bottom: 30px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      border: 1px solid var(--border-color);
+    }
+
+    .section-title {
+      font-size: 22px;
+      color: var(--accent-color);
+      margin-top: 0;
+      margin-bottom: 20px;
+      padding-bottom: 10px;
+      border-bottom: 1px dashed var(--border-color);
+    }
+
+    h3 {
+      font-size: 18px;
+      margin-top: 24px;
+      margin-bottom: 12px;
+      color: var(--header-color);
+    }
+
+    p, li {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    ul, ol {
+      padding-left: 20px;
+      margin-bottom: 16px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      font-size: 15px;
+    }
+
+    th, td {
+      border: 1px solid var(--border-color);
+      padding: 12px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #edf2f7;
+      color: var(--header-color);
+    }
+
+    .task-list {
+      counter-reset: task;
+    }
+
+    .task-item {
+      counter-increment: task;
+      margin-bottom: 20px;
+    }
+
+    .task-item::before {
+      content: "【任務 " counter(task) "】";
+      display: block;
+      font-weight: bold;
+      color: var(--accent-color);
+      margin-bottom: 8px;
+    }
+
+    .question {
+      margin-bottom: 12px;
+    }
+
+    .multiple-choice {
+      margin-left: 20px;
+    }
+
+    .multiple-choice li {
+      list-style-type: upper-alpha;
+    }
+
+    .highlight {
+      background-color: #ebf8ff;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      color: #a0aec0;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding: 12px;
+      }
+      .section {
+        padding: 18px;
+      }
+      h1 {
+        font-size: 24px;
+      }
+      .section-title {
+        font-size: 20px;
+      }
+      p, li {
+        font-size: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>《解碼鳥語》探究與實作學生學習單</h1>
+      <div class="subtitle">班級：__________　座號：__________　姓名：__________</div>
+      <div class="subtitle">上集｜下集｜大山雀｜鈴木俊貴｜鳥語研究</div>
+    </header>
+
+    <!-- 第一節課 -->
+    <div class="section">
+      <h2 class="section-title">第一節課：科學探究的起點</h2>
+
+      <div class="task-list">
+        <div class="task-item">
+          <h3>【任務一：觀察與紀錄】</h3>
+          <p>請在觀看影片（上集）時，記錄以下關鍵資訊。</p>
+          <ol>
+            <li class="question"><strong>最初的觀察與好奇：</strong>鈴木博士最初在輕井澤的森林中，對山雀的什麼行為感到好奇？</li>
+            <li class="question"><strong>發現問題（矛盾點）：</strong>他觀察到的「分享食物」行為，與當時生物學界的哪個主流理論（或書籍）產生了矛盾？這個矛盾點是什麼？</li>
+            <li class="question"><strong>初步的實驗與發現：</strong>
+              <ul>
+                <li>他如何驗證「叫聲能吸引同伴」這個想法？</li>
+                <li>他發現，群體進食能帶來什麼生存優勢？（請數據化說明）</li>
+              </ul>
+            </li>
+            <li class="question"><strong>科學家的特質：</strong>影片中，哪個片段最讓你感受到鈴木博士作為一位科學家的堅持、熱情或嚴謹？請簡述之。</li>
+          </ol>
+        </div>
+
+        <div class="task-item">
+          <h3>【任務二：小組討論】</h3>
+          <ol>
+            <li class="question"><strong>數據的誠實：</strong>鈴木博士為什麼決定將大學時期辛苦收集的數據「全部捨棄」？如果今天你做科展，發現數據可能存在瑕疵，你會怎麼選擇？這個決定體現了什麼重要的科學態度？</li>
+            <li class="question"><strong>從經驗到科學：</strong>鈴木博士的指導教授——長谷川老師，僅憑一句「因為牠們很可憐啊」來解釋自己復育信天翁的動機。這份對動物的「同理心」，在科學研究中扮演了什麼樣的角色？你認為科學研究可以是純然客觀的嗎？</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- 第二節課 -->
+    <div class="section">
+      <h2 class="section-title">第二節課：科學的淬鍊與影響</h2>
+
+      <div class="task-list">
+        <div class="task-item">
+          <h3>【任務三：解構一個優雅的實驗】</h3>
+          <p>請在觀看影片（下集）後，分析鈴木博士的經典實驗。</p>
+          <table>
+            <thead>
+              <tr>
+                <th></th>
+                <th>證明「喳、喳、喳」=「蛇」的錯視實驗</th>
+                <th>證明「文法規則」的語序實驗</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>研究問題</strong></td>
+                <td>如何證明鳥聽到叫聲時，腦中浮現的是「蛇」的具體意象？</td>
+                <td>大山雀的組合叫聲中，詞語的順序是否重要？</td>
+              </tr>
+              <tr>
+                <td><strong>操縱變因</strong></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><strong>應變變因</strong></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><strong>控制變因</strong></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><strong>實驗結論</strong></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td><strong>這個實驗最巧妙/聰明的地方在哪裡？</strong></td>
+                <td></td>
+                <td></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="task-item">
+          <h3>【任務四：小組思辨】</h3>
+          <ol>
+            <li class="question"><strong>科學的對話：</strong>當語言學家質疑鈴木博士的研究時（認為組合叫聲只是時間上連續的聲音），他如何設計新的實驗（雙喇叭實驗）來回應這個質疑？這個過程告訴我們，科學知識是如何建立起來的？</li>
+            <li class="question"><strong>典範的轉移：</strong>鈴木博士的研究，將人類對動物溝通的理解，從「只是情緒反應」提升到「擁有單字與文法」。這樣的轉變，在科學上稱之為「典範轉移」。這對我們如何看待人類與其他動物的關係，帶來了什麼樣的啟示？我們還抱持著哪些「人類中心」的觀點？</li>
+            <li class="question"><strong>井外的青蛙：</strong>鈴木博士稱他的科普推廣為「青蛙人拯救大作戰」。他為什麼認為人類是「井底之蛙」？你認為，在今天這個資訊爆炸的時代，我們是否依然可能活在某種「井」中？科學探究，如何幫助我們跳出這口井？</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- 第三節課 -->
+    <div class="section">
+      <h2 class="section-title">第三節課：學習評量與探究</h2>
+
+      <div class="task-item">
+        <h3>【任務五：《解碼鳥語》學習評量】</h3>
+
+        <h4>第一部分：單選題（共 5 題，每題 4 分）</h4>
+        <ol class="multiple-choice">
+          <li>根據影片內容，鈴木博士最初投入鳥語研究的起點，是源於觀察到哪一個現象與當時的科學理論產生矛盾？<br>
+            (A) 雛鳥會模仿蛇的聲音嚇退敵人<br>
+            (B) 大山雀會利用翅膀手勢溝通<br>
+            <span class="highlight">(C) 發現食物的山雀會發出叫聲吸引同伴前來</span><br>
+            (D) 不同地區的大山雀竟然能聽懂彼此的文法<br>
+            (E) 雛鳥尚未睜眼就能聽音辨位等待餵食
+          </li>
+          <li>在研究所時期，鈴木博士決定將大學辛苦收集的數據全部捨棄，其主要原因為何？<br>
+            (A) 錄音設備品質不佳，充滿雜訊<br>
+            (B) 樣本數量不足，無法進行有效的統計分析<br>
+            <span class="highlight">(C) 沒有為山雀標上腳環，無法排除個體差異的影響</span><br>
+            (D) 研究地點的鳥類數量太少，不具代表性<br>
+            (E) 他的指導教授認為研究方向有誤
+          </li>
+          <li>影片中提到，鈴木博士的「錯視實驗」被學界譽為「優雅(Elegant)」，下列何者最可能是此評價背後的原因？<br>
+            (A) 使用了最高階的精密儀器與 AI 分析技術<br>
+            <span class="highlight">(B) 以低成本且富含創意的設計，精準地驗證了核心假說</span><br>
+            (C) 實驗過程完全沒有對鳥類造成任何干擾<br>
+            (D) 論文的文筆優美，如同文學作品<br>
+            (E) 實驗成果照片非常具有藝術美感，因此成為期刊封面
+          </li>
+          <li>關於大山雀的「文法」研究，下列敘述何者正確？<br>
+            (A) 「嘰嘰嘰，嗶茲嗶」的順序代表「集合並警戒」<br>
+            (B) 芬蘭的大山雀完全聽不懂日本大山雀的叫聲，顯示鳥語有地區方言<br>
+            (C) 鈴木博士發現鳥語的文法規則比人類語言更複雜<br>
+            <span class="highlight">(D) 實驗證明，組合句的意義取決於固定的鳴叫順序</span><br>
+            (E) 鳥類的文法是後天學習而來，剛出生的雛鳥聽不懂
+          </li>
+          <li>鈴木博士稱其科普推廣計畫為「青蛙人拯救大作戰」，此比喻旨在表達下列何種觀點？<br>
+            (A) 他認為青蛙的溝通方式是解開動物語言的鑰匙<br>
+            (B) 他覺得自己像青蛙一樣，從井底跳出來看見了更廣闊的世界<br>
+            <span class="highlight">(C) 他擔憂人類像井底之蛙，因固守人類中心主義而對自然無知</span><br>
+            (D) 他希望拯救像青蛙一樣瀕臨絕種的動物<br>
+            (E) 他認為自己的研究過程像溫水煮青蛙一樣漫長而艱辛
+          </li>
+        </ol>
+
+        <h4>第二部分：多選題（共 5 題，每題 4 分，錯一選項得 2 分，錯兩選項或以上得 0 分）</h4>
+        <ol class="multiple-choice" start="6">
+          <li>影片中提及，鈴木博士在研究初期面臨了諸多挑戰，下列哪些選項符合他在輕井澤研究時的真實困境？<br>
+            <span class="highlight">(A) 缺乏研究經費，需親自打工賺取材料費</span><br>
+            <span class="highlight">(B) 居住環境惡劣，小屋內常有野鼠出沒</span><br>
+            <span class="highlight">(C) 飲食條件克難，曾一個月只靠米飯度日</span><br>
+            (D) 常有大型野生動物（如黑熊）在研究基地附近出沒<br>
+            (E) 當地居民反對，認為他的研究會干擾鳥類生態
+          </li>
+          <li>在「錯視實驗」中，鈴木博士巧妙地控制了許多變因。根據影片描述，下列哪些屬於此實驗的「控制變因」或必要條件？<br>
+            (A) 播放的叫聲必須是「喳、喳、喳」<br>
+            (B) 實驗對象是成年的大山雀<br>
+            <span class="highlight">(C) 樹枝的移動方式（像蛇一樣爬行或左右晃動）</span><br>
+            (D) 實驗的月份需在五月<br>
+            (E) 實驗地點的光線亮度
+          </li>
+          <li>鈴木博士的研究成果，對我們理解動物溝通帶來了許多啟示。下列哪些觀點是影片中提到的？<br>
+            <span class="highlight">(A) 動物的叫聲不僅是情緒反應，還能指涉具體事物</span><br>
+            <span class="highlight">(B) 跨物種之間的溝通在自然界是真實存在的，例如松鼠能聽懂鳥語</span><br>
+            (C) 鳥類的語言能力完全是基因決定的本能，與後天學習無關<br>
+            <span class="highlight">(D) 鳥類也會使用「欺騙」的策略來獲取利益</span><br>
+            (E) 動物語言的演化是為了最終能發展成如人類一樣複雜的語言
+          </li>
+          <li>為了反駁「組合叫聲只是時間上連續的聲音」這個質疑，鈴木博士設計了「雙喇叭實驗」。關於此實驗，下列敘述哪些是正確的？<br>
+            <span class="highlight">(A) 實驗組是將「嗶茲嗶」和「嘰嘰嘰」由同一個喇叭依序播放</span><br>
+            <span class="highlight">(B) 對照組是將「嗶茲嗶」和「嘰嘰嘰」由兩個不同的喇叭同時播放</span><br>
+            <span class="highlight">(C) 實驗結果顯示，大山雀只對單一來源的組合叫聲有反應</span><br>
+            <span class="highlight">(D) 此實驗證明了組合叫聲必須由同一個體發出，才構成一個「句子」</span><br>
+            (E) 此實驗最終未能說服語言學家，雙方仍存在巨大分歧
+          </li>
+          <li>鈴木博士的故事，體現了 108 課綱所強調的「探究與實作」精神。下列哪些描述符合他在研究歷程中所展現的探究能力或態度？<br>
+            <span class="highlight">(A) 發現問題：從觀察「分享食物」的矛盾現象開始</span><br>
+            <span class="highlight">(B) 規劃研究：為求嚴謹而重新設計實驗，加入彩色腳環</span><br>
+            <span class="highlight">(C) 論證建模：透過「錯視實驗」建立聲音與意義的連結模型</span><br>
+            <span class="highlight">(D) 表達分享：將研究成果發表於國際期刊及投入科普教育</span><br>
+            <span class="highlight">(E) 團隊合作：與指導教授及國際學者交流，並與拍攝團隊合作</span>
+          </li>
+        </ol>
+
+        <h4>第三部分：科學素養探究題（共 4 題，20 分）</h4>
+        <p>小藍是一位生態研究員，她對臺灣特有種臺灣藍鵲的警戒叫聲感到好奇。臺灣藍鵲的社群結構緊密，常集體行動，牠們的天敵主要有來自空中的猛禽（如鳳頭蒼鷹）和來自地面的蛇類。小藍假設，臺灣藍鵲可能演化出不同的警戒叫聲，來分別示警這兩種截然不同的威脅。</p>
+        <p>為了驗證假說，小藍在野外錄製了臺灣藍鵲在實際遭遇鳳頭蒼鷹和蛇類時所發出的兩種不同叫聲，她將前者命名為「高頻聲（A聲）」，後者命名為「嘎嘎聲（B聲）」。接著，她在一個穩定的臺灣藍鵲家族領域內，架設喇叭並播放錄音，同時記錄鳥群的反應。她將鳥群的反應行為分為三類：「抬頭望天」、「低頭搜地」與「無反應」。實驗重複進行了 50 次，結果如下表及下圖。</p>
+
+        <table>
+          <caption><strong>表一：不同叫聲引發的行為次數統計</strong></caption>
+          <thead>
+            <tr>
+              <th>播放的叫聲</th>
+              <th>抬頭望天</th>
+              <th>低頭搜地</th>
+              <th>無反應</th>
+              <th>總計</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>高頻聲 (A聲)</td>
+              <td>42</td>
+              <td>3</td>
+              <td>5</td>
+              <td>50</td>
+            </tr>
+            <tr>
+              <td>嘎嘎聲 (B聲)</td>
+              <td>4</td>
+              <td>39</td>
+              <td>7</td>
+              <td>50</td>
+            </tr>
+            <tr>
+              <td>對照組 (白噪音)</td>
+              <td>2</td>
+              <td>1</td>
+              <td>47</td>
+              <td>50</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <ol start="11">
+          <li class="question"><strong>(單選題，4 分)</strong> 根據上述情境，小藍這項研究最主要想探討的核心問題是什麼？<br>
+            (A) 臺灣藍鵲的數量與天敵多寡的關係<br>
+            (B) 鳳頭蒼鷹和蛇類哪一種對臺灣藍鵲的威脅比較大<br>
+            <span class="highlight">(C) 臺灣藍鵲的警戒叫聲是否具有指涉特定天敵的功能</span><br>
+            (D) 臺灣藍鵲的社群行為如何幫助牠們抵禦天敵<br>
+            (E) 不同地區的臺灣藍鵲是否存在叫聲的方言差異
+          </li>
+          <li class="question"><strong>(多選題，4 分)</strong> 根據表一與圖一的數據，下列哪些推論是合理的？<br>
+            <span class="highlight">(A) 高頻聲（A聲）很可能代表來自空中的威脅</span><br>
+            <span class="highlight">(B) 嘎嘎聲（B聲）與地面威脅的關聯性較高</span><br>
+            (C) 臺灣藍鵲對所有聲音都會產生強烈的警戒反應<br>
+            <span class="highlight">(D) 對照組的設置，是為了確認藍鵲的反應是針對特定叫聲，而非任何聲音</span><br>
+            (E) 數據顯示，高頻聲（A聲）的警戒效果比嘎嘎聲（B聲）更顯著
+          </li>
+          <li class="question"><strong>(圖表分析問答題，4 分)</strong> 請簡要說明圖一中「對照組」的數據所呈現的意義，以及它在整個實驗中的重要性。</li>
+          <li class="question"><strong>(實驗規劃申論題，8 分)</strong> 小藍的同事質疑：「嘎嘎聲（B聲）或許只是因為比較大聲、比較刺耳，所以才讓藍鵲低頭尋找騷動來源，不代表牠們真的『聽懂』聲音的意義。」請參考鈴木博士的『錯視實驗』精神，為小藍規劃一個後續實驗，來回應同事的質疑，並證明「嘎嘎聲」確實能在藍鵲腦中喚起「蛇」的具體意象。（請說明你的實驗組與對照組設計）</li>
+        </ol>
+      </div>
+    </div>
+
+    <!-- 第四節 -->
+    <div class="section">
+      <h2 class="section-title">第四節：鳥語探究實作</h2>
+      <p><strong>說明：</strong>假設你是野外研究員，要研究學校附近常見的鳥類（如白頭翁、斑文鳥或麻雀），你懷疑牠們也有不同的叫聲代表不同訊息。請根據下列探究架構，設計一個小型研究方案。</p>
+
+      <ol>
+        <li><strong>問題形成：</strong>你想知道這些鳥類的叫聲是否具有特定含義？請寫出你的研究問題。<br>
+          例：________________________________________________________________________<br>
+          _______________________________________________________________________
+        </li>
+        <li><strong>假設建立：</strong>根據觀察，假設鳥類的不同叫聲與行為有關。<br>
+          假設：______________________________________________________________________<br>
+          ________________________________________________________________________
+        </li>
+        <li><strong>實驗設計：</strong>觀察或錄音記錄鳥類叫聲，並標註行為（如警戒、覓食、求偶）。<br>
+          設計方式：___________________________________________________________________
+        </li>
+        <li><strong>資料分析：</strong>比較叫聲與行為是否有對應規則。<br>
+          觀察結果：___________________________________________________________________
+        </li>
+        <li><strong>結論與反思：</strong>說明是否支持原假設，並思考研究限制與改進方向。<br>
+          結論：____________________________________________________________
+        </li>
+      </ol>
+    </div>
+
+    <footer>
+      <p>《解碼鳥語》學生學習單｜適用於高中生物探究與實作課程</p>
+    </footer>
+  </div>
+</body>
+</html>
